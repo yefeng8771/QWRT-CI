@@ -4,7 +4,7 @@
     "ciBranch": "main",
     "sourceRepo": "VIKINGYFY/immortalwrt",
     "sourceBranch": "main",
-    "currentCiCommit": "3d334f3588fa4d81dfaff1fe4d8c0e6e3b46921c",
+    "currentCiCommit": "5f4d14c61fab554e48679a822e147fa38ab5b64a",
     "currentSourceCommit": "f9b0ce7650fdcc7f4793256a3ae43c1132e2bc49"
   },
   "githubRelease": [
@@ -26,8 +26,8 @@
       "requiredBuildTags": [
         "with_ebpf"
       ],
-      "currentTag": "v1.15.0-alpha.14-reF1nd",
-      "currentSha256": "6daaf6c09d143cddbd9c10eebe151b8182fe9ef74d4fab91475069eff064db76"
+      "currentTag": "v1.15.0-alpha.16-reF1nd",
+      "currentSha256": "9ba0949be8da7f92d0b7c16b621f8553f96b0b34b4006335e942d9f8c41efffe"
     }
   ],
   "gitRepo": [
