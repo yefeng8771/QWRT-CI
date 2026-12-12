@@ -14,9 +14,9 @@
       "sourceRepo": "Nciae-Zyh/stundeck",
       "assetSuffix": "-linux-arm64.tar.gz",
       "prerelease": false,
-      "currentTag": "v0.1.20261116085948",
-      "currentSha256": "bcedbe8134048f35b3defc55967e32a160eaf344539fe09b73e0502024686045",
-      "currentSourceTag": "v0.1.4"
+      "currentTag": "v0.1.20261210011207",
+      "currentSha256": "db571fe3e0673e50211edd9ad1895ae7b07f6a9e5aa0e1603218c13def3467f5",
+      "currentSourceTag": "v0.3.2"
     },
     {
       "name": "sing-box",
@@ -26,8 +26,8 @@
       "requiredBuildTags": [
         "with_ebpf"
       ],
-      "currentTag": "v1.15.0-alpha.16-reF1nd",
-      "currentSha256": "9ba0949be8da7f92d0b7c16b621f8553f96b0b34b4006335e942d9f8c41efffe"
+      "currentTag": "v1.15.0-alpha.18-reF1nd",
+      "currentSha256": "9e98d5713d218b5e560898dd4ae4e29e8ce1d1917c6f17abbd4cc8f800cf1284"
     }
   ],
   "gitRepo": [
@@ -35,7 +35,7 @@
       "name": "natmapt",
       "repo": "muink/openwrt-natmapt",
       "ref": "master",
-      "currentCommit": "20a3b03b6fc5ed1f0d40598d2658710030daed7e"
+      "currentCommit": "ea551ff76cd73f12f59346c09162541807db133d"
     },
     {
       "name": "luci-app-natmapt",
@@ -52,8 +52,8 @@
       "feedMakefile": "utils/syncthing/Makefile",
       "prerelease": true,
       "sourceAssetTemplate": "syncthing-source-{tag}.tar.gz",
-      "sourceVersion": "v2.1.7-rc.4",
-      "sourceSha256": "546cf20d9968004449392a8ad9120e215afef3c162e33f792fd9c1941f64ec74"
+      "sourceVersion": "v2.2.0-rc.1",
+      "sourceSha256": "ccc11d55ed1661ba249702a13d262013bce7baaf374c086d59dd1b7cf7a7048e"
     }
   ]
 }
