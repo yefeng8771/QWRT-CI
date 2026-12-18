@@ -4,7 +4,7 @@
     "ciBranch": "main",
     "sourceRepo": "VIKINGYFY/immortalwrt",
     "sourceBranch": "main",
-    "currentCiCommit": "5f4d14c61fab554e48679a822e147fa38ab5b64a",
+    "currentCiCommit": "3e80f298def7924dced45344c06743999d080b76",
     "currentSourceCommit": "f9b0ce7650fdcc7f4793256a3ae43c1132e2bc49"
   },
   "githubRelease": [
@@ -26,8 +26,8 @@
       "requiredBuildTags": [
         "with_ebpf"
       ],
-      "currentTag": "v1.15.0-alpha.18-reF1nd",
-      "currentSha256": "9e98d5713d218b5e560898dd4ae4e29e8ce1d1917c6f17abbd4cc8f800cf1284"
+      "currentTag": "v1.15.0-beta.1-reF1nd",
+      "currentSha256": "126b8b73d05f32f47991f6d7cf154b73ba3d75196de2aa8652200f1bba7e0472"
     }
   ],
   "gitRepo": [
@@ -35,13 +35,13 @@
       "name": "natmapt",
       "repo": "muink/openwrt-natmapt",
       "ref": "master",
-      "currentCommit": "ea551ff76cd73f12f59346c09162541807db133d"
+      "currentCommit": "fe400b02fa6775b2ed36449659e968eaa46ffa37"
     },
     {
       "name": "luci-app-natmapt",
       "repo": "muink/luci-app-natmapt",
       "ref": "master",
-      "currentCommit": "1b023f9b968e4cf9e786a7a3061225ae1cf8e328"
+      "currentCommit": "67962116a234e6f712a710cadbbe6ca6ca69b878"
     }
   ],
   "feedPatch": [
