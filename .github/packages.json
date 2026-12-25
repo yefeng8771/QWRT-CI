@@ -4,7 +4,7 @@
     "ciBranch": "main",
     "sourceRepo": "VIKINGYFY/immortalwrt",
     "sourceBranch": "main",
-    "currentCiCommit": "3e80f298def7924dced45344c06743999d080b76",
+    "currentCiCommit": "592f7ddb4baf7237115f869c255d80e7ee06aba4",
     "currentSourceCommit": "f9b0ce7650fdcc7f4793256a3ae43c1132e2bc49"
   },
   "githubRelease": [
@@ -26,8 +26,8 @@
       "requiredBuildTags": [
         "with_ebpf"
       ],
-      "currentTag": "v1.15.0-beta.1-reF1nd",
-      "currentSha256": "126b8b73d05f32f47991f6d7cf154b73ba3d75196de2aa8652200f1bba7e0472"
+      "currentTag": "v1.15.0-beta.6-reF1nd",
+      "currentSha256": "dba197857f3595f60e6008d9cdb6e95a16072ac22d8978879a21180775fd4833"
     }
   ],
   "gitRepo": [
@@ -41,7 +41,7 @@
       "name": "luci-app-natmapt",
       "repo": "muink/luci-app-natmapt",
       "ref": "master",
-      "currentCommit": "67962116a234e6f712a710cadbbe6ca6ca69b878"
+      "currentCommit": "d2eff813446dc4602f9732522c318eeee0d92143"
     }
   ],
   "feedPatch": [
@@ -52,8 +52,8 @@
       "feedMakefile": "utils/syncthing/Makefile",
       "prerelease": true,
       "sourceAssetTemplate": "syncthing-source-{tag}.tar.gz",
-      "sourceVersion": "v2.2.0-rc.1",
-      "sourceSha256": "ccc11d55ed1661ba249702a13d262013bce7baaf374c086d59dd1b7cf7a7048e"
+      "sourceVersion": "v2.2.1-rc.1",
+      "sourceSha256": "b06d5595217beacb463a57d6e3f03e0708627474519f01d5f806ceda594a26af"
     }
   ]
 }
