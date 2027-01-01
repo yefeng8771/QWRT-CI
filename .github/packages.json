@@ -4,7 +4,7 @@
     "ciBranch": "main",
     "sourceRepo": "VIKINGYFY/immortalwrt",
     "sourceBranch": "main",
-    "currentCiCommit": "592f7ddb4baf7237115f869c255d80e7ee06aba4",
+    "currentCiCommit": "be169dda2fdf4b48e76f0bb5daf8d797a501e434",
     "currentSourceCommit": "f9b0ce7650fdcc7f4793256a3ae43c1132e2bc49"
   },
   "githubRelease": [
@@ -26,8 +26,8 @@
       "requiredBuildTags": [
         "with_ebpf"
       ],
-      "currentTag": "v1.15.0-beta.6-reF1nd",
-      "currentSha256": "dba197857f3595f60e6008d9cdb6e95a16072ac22d8978879a21180775fd4833"
+      "currentTag": "v1.15.0-beta.7-reF1nd",
+      "currentSha256": "b48d16477ca62f91971b1c084ef4bbbfdb22dd26784b69c8bdb23c2936bf5f53"
     }
   ],
   "gitRepo": [
@@ -52,8 +52,8 @@
       "feedMakefile": "utils/syncthing/Makefile",
       "prerelease": true,
       "sourceAssetTemplate": "syncthing-source-{tag}.tar.gz",
-      "sourceVersion": "v2.2.1-rc.1",
-      "sourceSha256": "b06d5595217beacb463a57d6e3f03e0708627474519f01d5f806ceda594a26af"
+      "sourceVersion": "v2.2.1-rc.3",
+      "sourceSha256": "4aa509ac72f4080c4a3280e7b2ed5875d990455b84aa6aecdbd14cfa9a590f76"
     }
   ]
 }
