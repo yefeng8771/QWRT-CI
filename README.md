@@ -6,15 +6,7 @@
 
 [Krill-Code](https://www.krill-code.com/register?invite=959NHQCZGT)
 
-1. **禁止修改任何上游文件**（文件头带 `# SPDX-License-Identifier: MIT` + `# Copyright (C) 2026 VIKINGYFY`）。  
-   所有自定义必须走新增文件 + 上游原生钩子：
-   - `Scripts/Packages.sh` 会 `source $GITHUB_WORKSPACE/Scripts/PRIVATE.sh`
-   - `Scripts/Settings.sh` 会 `cat Config/PRIVATE.txt` 追加到 `.config`
-
-2. **启用 `git merge -X theirs` 强制合并**，任何对上游文件的修改会在下次每日同步时被静默吞掉。  
-   自有文件在上游不存在，完全不受影响。
-
-3. **绝不可用 `git reset --hard upstream/main`** — 那会抹掉全部自有增量文件。
+# 自用修改版插件
 
 ---
 
